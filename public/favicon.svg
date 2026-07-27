@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#4F2C2A"/>
+  <circle cx="50" cy="14" r="4" fill="#C47A5E"/>
+  <text
+    x="32"
+    y="41"
+    text-anchor="middle"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace"
+    font-size="20"
+    font-weight="700"
+    letter-spacing="-0.5"
+  >
+    <tspan fill="#C47A5E">&lt;</tspan><tspan fill="#FDFAF6">C</tspan><tspan fill="#C47A5E">/&gt;</tspan>
+  </text>
+</svg>
