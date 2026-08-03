@@ -7,8 +7,7 @@ export const profile = {
   summary:
     'Frontend Developer with 10+ years of experience in designing and developing responsive, scalable, and high-performance web applications. Proficient in React.js, Next.js, JavaScript, HTML5, CSS3, and Tailwind CSS. Experienced in building reusable UI components, integrating REST APIs, optimizing application performance, and delivering intuitive user experiences.',
   email: 'chandnisingh591@gmail.com',
-  linkedin: 'https://linkedin.com/in/chandni',
-  github: 'https://github.com/chandni',
+  linkedin: 'https://www.linkedin.com/feed/',
   resumeUrl: '#',
 }
 
@@ -69,10 +68,10 @@ export const technicalSkills = [
 
 export const experience = [
   {
-    role: 'Senior Frontend Developer',
-    company: 'Tech Solutions Inc.',
-    duration: '2021 – Present',
-    technologies: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'REST APIs'],
+    role: 'Frontend Developer (Technical Lead)',
+    company: 'Agiliad Technologies',
+    duration: 'Nov 2022 – April 2025',
+    technologies: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'REST APIs', 'Jest'],
     responsibilities: [
       'Developed scalable React applications for enterprise clients',
       'Built reusable UI component libraries used across multiple products',
@@ -87,10 +86,10 @@ export const experience = [
     ],
   },
   {
-    role: 'Frontend Developer',
-    company: 'Digital Agency Co.',
-    duration: '2017 – 2021',
-    technologies: ['React.js', 'JavaScript', 'CSS3', 'Redux', 'REST APIs'],
+    role: 'Frontend Developer (Technical Lead)',
+    company: 'Chetu India Pvt. Ltd.',
+    duration: 'April 2019 – Nov 2022',
+    technologies: ['React.js', 'JavaScript', 'CSS3', 'Redux', 'REST APIs', 'HTML5', 'Tailwind CSS'],
     responsibilities: [
       'Built responsive e-commerce platforms and customer dashboards',
       'Implemented pixel-perfect UI from Figma and Adobe XD designs',
@@ -98,14 +97,15 @@ export const experience = [
       'Worked in agile teams delivering features on tight deadlines',
     ],
     achievements: [
-      'Delivered 15+ client projects on time with high satisfaction ratings',
+      'Delivered multiple client projects on time with high satisfaction ratings',
       'Introduced component-based architecture reducing dev time by 25%',
+      'Grew from frontend developer to technical lead within 2 years, mentoring a team of 5+ developers'
     ],
   },
   {
-    role: 'Junior Frontend Developer',
-    company: 'Web Studio Labs',
-    duration: '2014 – 2017',
+    role: 'Frontend Developer',
+    company: 'Brancosoft Pvt. Ltd.',
+    duration: 'Nov 2017 – April 2019',
     technologies: ['HTML5', 'CSS3', 'JavaScript', 'jQuery', 'Bootstrap'],
     responsibilities: [
       'Developed responsive landing pages and marketing websites',
@@ -115,30 +115,42 @@ export const experience = [
     ],
     achievements: [
       'Contributed to award-winning agency portfolio website',
-      'Grew from intern to full-time developer within 12 months',
+      'Intract directly with clients to understand requirements and deliver solutions'
+    ],
+  },
+   {
+    role: 'Frontend Developer',
+    company: 'WNI Technologies Pvt. Ltd.',
+    duration: 'March 2016 – Nov 2017',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'jQuery', 'Bootstrap'],
+    responsibilities: [
+      'Developed responsive landing pages and marketing websites',
+      'Converted static designs into interactive web experiences'
+    ],
+    achievements: [
+      'Contributed to create the web presence of multiple clients',
+      'Grew from junior developer to full-time developer within few months',
     ],
   },
 ]
 
 export const projects = [
   {
-    name: 'E-Commerce Dashboard',
+    name: 'Chatbot AI Agent',
     description:
-      'A full-featured admin dashboard for managing products, orders, and analytics with real-time data visualization.',
-    technologies: ['React.js', 'Tailwind CSS', 'REST API', 'Chart.js'],
-    features: ['Authentication', 'Product Management', 'Charts & Analytics', 'Responsive Design'],
-    github: 'https://github.com/chandni',
-    demo: 'https://example.com',
+      'AI-powered chatbot application providing intelligent responses, conversation flow, and a polished user experience.',
+    technologies: ['React.js', 'Tailwind CSS', 'AI Chat', 'Realtime Messaging'],
+    features: ['Chat Interface', 'Conversation History', 'Smart Suggestions', 'Responsive Design'],
+    demo: 'https://expence-tracker-tj2s.vercel.app/',
     gradient: 'from-violet-500 to-purple-600',
   },
   {
-    name: 'SaaS Landing Platform',
+    name: 'SaaS Landing Page',
     description:
-      'High-converting marketing site with animated sections, pricing tables, and seamless mobile experience.',
+      'Modern SaaS marketing page with animated sections, pricing features, and conversion-driven UX.',
     technologies: ['Next.js', 'Framer Motion', 'Tailwind CSS'],
     features: ['SSR & SEO', 'Dark Mode', 'Contact Forms', 'Performance Optimized'],
-    github: 'https://github.com/chandni',
-    demo: 'https://example.com',
+    demo: 'https://chat-flow-saas-landing.vercel.app/',
     gradient: 'from-cyan-500 to-blue-600',
   },
   {
@@ -147,8 +159,7 @@ export const projects = [
       'Collaborative project management tool with drag-and-drop boards, team assignments, and real-time updates.',
     technologies: ['React.js', 'Redux', 'Firebase', 'CSS Modules'],
     features: ['Drag & Drop', 'Real-time Sync', 'Team Collaboration', 'Notifications'],
-    github: 'https://github.com/chandni',
-    demo: 'https://example.com',
+    demo: null,
     gradient: 'from-emerald-500 to-teal-600',
   },
 ]

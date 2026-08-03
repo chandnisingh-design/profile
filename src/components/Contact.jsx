@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import { Mail, Link, Code2, Download, Send, MapPin, Loader2 } from 'lucide-react'
+import { Mail, Link, Download, Send, MapPin, Loader2 } from 'lucide-react'
 import { AnimatedSection, SectionHeading } from './AnimatedSection'
 import { profile } from '../data/portfolio'
 
@@ -47,7 +47,6 @@ export default function Contact() {
   const links = [
     { icon: Mail, label: 'Email', href: `mailto:${profile.email}`, value: profile.email },
     { icon: Link, label: 'LinkedIn', href: profile.linkedin, value: 'Connect on LinkedIn' },
-    { icon: Code2, label: 'GitHub', href: profile.github, value: 'View my repositories' },
     { icon: Download, label: 'Resume', href: profile.resumeUrl, value: 'Download Resume' },
   ]
 
@@ -119,10 +118,10 @@ export default function Contact() {
               ))}
             </div>
 
-            <div className="contact__location">
+            {/* <div className="contact__location">
               <MapPin size={18} />
               <span>Available for remote & on-site opportunities</span>
-            </div>
+            </div> */}
           </div>
 
           <motion.form

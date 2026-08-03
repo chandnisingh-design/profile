@@ -63,16 +63,16 @@ export default function Hero() {
               <Mail size={18} />
               Contact Me
             </a>
-            <a href={profile.resumeUrl} className="btn btn--ghost" download>
+            {/* <a href={profile.resumeUrl} className="btn btn--ghost" download>
               <Download size={18} />
               Download Resume
-            </a>
+            </a> */}
           </motion.div>
 
-          <motion.div className="hero__stats" variants={item}>
+          {/* <motion.div className="hero__stats" variants={item}>
             {[
               { value: '10+', label: 'Years Experience' },
-              { value: '50+', label: 'Projects Delivered' },
+              { value: '20+', label: 'Projects Delivered' },
               { value: '30+', label: 'Happy Clients' },
             ].map((stat) => (
               <div key={stat.label} className="hero__stat">
@@ -80,7 +80,7 @@ export default function Hero() {
                 <span className="hero__stat-label">{stat.label}</span>
               </div>
             ))}
-          </motion.div>
+          </motion.div> */}
         </motion.div>
 
         <motion.div

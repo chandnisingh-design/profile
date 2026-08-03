@@ -44,7 +44,7 @@ export default function Navbar() {
         </ul>
 
         <a href="#contact" className="btn btn--primary navbar__cta">
-          Hire Me
+          Connect with me
         </a>
 
         <button
@@ -84,7 +84,7 @@ export default function Navbar() {
               className="btn btn--primary"
               onClick={() => setMobileOpen(false)}
             >
-              Hire Me
+              Connect with me
             </a>
           </motion.div>
         )}

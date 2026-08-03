@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ExternalLink, Code2 } from 'lucide-react'
+import { ExternalLink } from 'lucide-react'
 import { AnimatedSection, SectionHeading, StaggerContainer, StaggerItem } from './AnimatedSection'
 import { projects } from '../data/portfolio'
 
@@ -48,14 +48,21 @@ export default function Projects() {
                   </ul>
 
                   <div className="project-card__links">
-                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="project-card__link">
-                      <Code2 size={16} />
-                      GitHub
-                    </a>
-                    <a href={project.demo} target="_blank" rel="noopener noreferrer" className="project-card__link project-card__link--primary">
-                      <ExternalLink size={16} />
-                      Live Demo
-                    </a>
+                    {project.demo ? (
+                      <a href={project.demo} target="_blank" rel="noopener noreferrer" className="project-card__link project-card__link--primary">
+                        <ExternalLink size={16} />
+                        Live Demo
+                      </a>
+                    ) : (
+                      <button
+                        type="button"
+                        className="project-card__link project-card__link--primary"
+                        onClick={() => window.alert('Coming soon')}
+                      >
+                        <ExternalLink size={16} />
+                        Coming Soon
+                      </button>
+                    )}
                   </div>
                 </div>
               </motion.article>

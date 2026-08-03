@@ -1,9 +1,8 @@
 import { motion } from 'framer-motion'
-import { ArrowUp, Code2, Link, Mail, MapPin } from 'lucide-react'
+import { ArrowUp, Link, Mail, MapPin } from 'lucide-react'
 import { profile, navLinks } from '../data/portfolio'
 
 const socialLinks = [
-  { icon: Code2, label: 'GitHub', href: profile.github },
   { icon: Link, label: 'LinkedIn', href: profile.linkedin },
   { icon: Mail, label: 'Email', href: `mailto:${profile.email}` },
 ]
@@ -48,7 +47,7 @@ export default function Footer() {
             whileHover={{ scale: 1.03, y: -2 }}
             whileTap={{ scale: 0.98 }}
           >
-            Start a Project
+            Let's discuss your project
             <span aria-hidden="true">→</span>
           </motion.a>
         </motion.div>
@@ -83,10 +82,10 @@ export default function Footer() {
             <a href={`mailto:${profile.email}`} className="footer__email">
               {profile.email}
             </a>
-            <p className="footer__location">
+            {/* <p className="footer__location">
               <MapPin size={16} aria-hidden="true" />
               Available for remote & on-site
-            </p>
+            </p> */}
           </div>
 
           <div className="footer__connect">
